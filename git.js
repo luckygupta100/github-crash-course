@@ -1,2 +1,3 @@
 const gabbar="meow0"
-const name= "mai kaha ladle"
+
+const name1="meow"
