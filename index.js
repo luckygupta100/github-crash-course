@@ -5,4 +5,6 @@ const marks=100
 function sar(){
     const name1="lucky"
 }
-sar()
+function man(a,b,c,d){
+    c=a+b-c-d
+}
